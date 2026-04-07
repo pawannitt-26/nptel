@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "question": "In econometrics, the 'error' term in the regression model is mostly used to represent:",
+            "options": [
+                "Measurement error in presenting data",
+                "Faults committed while collecting data",
+                "The gap between the average value and the predicted value",
+                "The gap between the conditional average value and the actual value",
+                "None of the above"
+            ],
+            "correct_answer": "None of the above"
+        },
+        {
+            "question": "The coefficients estimated from the regression model are applicable to:",
+            "options": [
+                "All the individuals in a given population",
+                "Only those individuals that appear in the sample chosen",
+                "Only the representative individual",
+                "Only the individual with average values for the explanatory variables",
+                "Both (c) and (d)"
+            ],
+            "correct_answer": "Both (c) and (d)"
+        },
+        {
+            "question": "The regression model should be linear in:",
+            "options": [
+                "Explanatory variables",
+                "Parameters",
+                "Error term",
+                "Both explanatory variables and parameters",
+                "Either explanatory variables or parameters"
+            ],
+            "correct_answer": "Parameters"
+        },
+        {
+            "question": "The zero-mean assumption for the error distribution is essentially required for:",
+            "options": [
+                "Estimation",
+                "Testing for significance",
+                "Both (a) and (b)",
+                "Neither of (a) and (b)",
+                "Either (a) or (b) – depending on the objective of the research"
+            ],
+            "correct_answer": "Estimation"
+        },
+        {
+            "question": "The normality assumption for the error distribution is required for:",
+            "options": [
+                "Estimation",
+                "Hypothesis testing",
+                "Both (a) and (b)",
+                "Neither of (a) and (b)",
+                "Either (a) or (b) – depending on the objective of the research"
+            ],
+            "correct_answer": "Hypothesis testing"
+        },
+        {
+            "question": "Which name(s) is (are) associated with the word 'regression'?",
+            "options": [
+                "Hausman",
+                "Durbin",
+                "Galton",
+                "Arellano-Bond",
+                "Anderson-Tsiao"
+            ],
+            "correct_answer": "Galton"
+        },
+        {
+            "question": "Regression involves:",
+            "options": [
+                "Dependence analysis of the dependent variable (Y) on the independent variable (X)",
+                "Predicting the average value of Y for a given value of X",
+                "Understanding the mechanism as to how X causes Y",
+                "Both (a) and (b)",
+                "Both (a) and (c)"
+            ],
+            "correct_answer": "Both (a) and (b)"
+        },
+        {
+            "question": "\"The conditional mean of Y\" – here, the mean is \"conditional\" on:",
+            "options": [
+                "X",
+                "Y",
+                "N",
+                "Both X and Y",
+                "Both X and n"
+            ],
+            "correct_answer": "X"
+        },
+        {
+            "question": "Choose the correct statement regarding the population regression function:",
+            "options": [
+                "The stochastic form assumes that E(u)=0",
+                "The deterministic form assumes that E(u)=0",
+                "Both (a) and (b) are true",
+                "None of the forms assume that E(u)=0",
+                "The assumption depends on the nature of the population regression function chosen"
+            ],
+            "correct_answer": "The deterministic form assumes that E(u)=0"
+        },
+        {
+            "question": "In econometrics, the 'residual or predicted error' term in the regression model is mostly used to represent:",
+            "options": [
+                "Measurement error in presenting data",
+                "Faults committed while collecting data",
+                "The gap between the average value and the predicted value of the dependent variable",
+                "The gap between the predicted value and the actual value of the dependent variable",
+                "The gap between the conditional average value and the actual value of the dependent variable"
+            ],
+            "correct_answer": "The gap between the predicted value and the actual value of the dependent variable"
+        }
+    ]
+}

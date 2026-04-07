@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "question": "What is the correct expression for the goodness of fit (R²)?",
+            "options": [
+                "R² = ESS/ TSS",
+                "R² = (1-ESS)/ TSS",
+                "R² = 1-(ESS/ TSS)",
+                "R = (1-ESS)/ TSS",
+                "R² = 1-( ESS/ TSS)"
+            ],
+            "correct_answer": "R² = ESS/ TSS"
+        },
+        {
+            "question": "For a model with k parameters and n sample observations, the degrees of freedom for TSS:",
+            "options": [
+                "(k-1)",
+                "(n-1)",
+                "(n-k)",
+                "(k-n)",
+                "(n-k-1)"
+            ],
+            "correct_answer": "(n-1)"
+        },
+        {
+            "question": "For a model with k parameters and n sample observations, the degrees of freedom for RSS:",
+            "options": [
+                "(k-1)",
+                "(n-1)",
+                "(n-k)",
+                "(k-n)",
+                "(n-k-1)"
+            ],
+            "correct_answer": "(n-k)"
+        },
+        {
+            "question": "For a model with k parameters and n sample observations, the degrees of freedom for ESS:",
+            "options": [
+                "(k-1)",
+                "(n-1)",
+                "(n-k)",
+                "(k-n)",
+                "(n-k-1)"
+            ],
+            "correct_answer": "(k-1)"
+        },
+        {
+            "question": "Which of the following statements is correct?",
+            "options": [
+                "A type I error is more (double) severe than type II error",
+                "A type I error is more (triple) severe than type II error",
+                "A type II error is more (double) severe than type I error",
+                "A type II error is more (triple) severe than type I error",
+                "Both are equally severe"
+            ],
+            "correct_answer": "A type I error is more (double) severe than type II error"
+        },
+        {
+            "question": "Type I error is committed when:",
+            "options": [
+                "Null hypothesis is rejected when it is not true",
+                "Null hypothesis is rejected when it is true",
+                "Null hypothesis is not rejected when it is not true",
+                "Null hypothesis is not rejected when it is true",
+                "None of the above are correct"
+            ],
+            "correct_answer": "Null hypothesis is rejected when it is true"
+        },
+        {
+            "question": "Type II error is committed when:",
+            "options": [
+                "Null hypothesis is rejected when it is not true",
+                "Null hypothesis is rejected when it is true",
+                "Null hypothesis is not rejected when it is not true",
+                "Null hypothesis is not rejected when it is true",
+                "None of the above are correct"
+            ],
+            "correct_answer": "Null hypothesis is not rejected when it is not true"
+        },
+        {
+            "question": "Choose the correct interpretation for confidence interval at α level of significance:",
+            "options": [
+                "The true value of the parameter is α% likely to lie in the estimated confidence interval",
+                "The true value of the parameter is (1-α)% likely to lie in the estimated confidence interval",
+                "The true value of the parameter is (α)% likely to be equal to the hypothesized value",
+                "The true value of the parameter is (1-α)% likely to be equal to the hypothesized value",
+                "None of the above are correct"
+            ],
+            "correct_answer": "None of the above are correct"
+        },
+        {
+            "question": "Choose the appropriate option:",
+            "options": [
+                "A variable is significant at a lower level of significance if it is significant at a higher one too.",
+                "A variable is insignificant at a higher level of significance if it is significant at a lower one too.",
+                "A variable is insignificant at a lower level of significance if it is significant at a higher one too.",
+                "A variable is significant at a higher level of significance if it is significant at a lower one too.",
+                "None of the above are correct."
+            ],
+            "correct_answer": "A variable is significant at a higher level of significance if it is significant at a lower one too."
+        },
+        {
+            "question": "Which of the following are the same:\nConcept 1: Level of significance\nConcept 2: Probability of type 1 error\nConcept 3: Size of critical region\nConcept 4: Region of non-rejection\nConcept 5: Region of confidence",
+            "options": [
+                "Concepts 1, 2, and 3 are the same; Concepts 4 and 5 are the same",
+                "Concepts 1 and 2 are the same; Concepts 3, 4 and 5 are the same",
+                "Concepts 1 and 3 are the same; Concepts 2, 4 and 5 are the same",
+                "Concepts 1, 2, and 4 are the same; Concepts 3 and 5 are the same",
+                "Concepts 1, 2, and 5 are the same; Concepts 3 and 4 are the same"
+            ],
+            "correct_answer": "Concepts 1, 2, and 3 are the same; Concepts 4 and 5 are the same"
+        }
+    ]
+}

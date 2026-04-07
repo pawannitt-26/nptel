@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "question": "Which of the following can regression analysis not explain?",
+            "options": [
+                "Variation of Y around its mean",
+                "Analysis of causation",
+                "Direction of causation",
+                "Both (a) and (c)",
+                "It can explain all of (a), (b), and (c)"
+            ],
+            "correct_answer": "Direction of causation"
+        },
+        {
+            "question": "Which of the following is not a justification for considering a logarithmic transformation?",
+            "options": [
+                "Addressing the possibility of skewed distribution for any of the variables",
+                "Lack of parity between the units for the variables",
+                "Linearising a non-linear relationship",
+                "Addressing the possibility of multicollinearity",
+                "Both (a) and (b)"
+            ],
+            "correct_answer": "Addressing the possibility of multicollinearity"
+        },
+        {
+            "question": "In which of the following regression models, the regression coefficient gives the value of elasticity directly?",
+            "options": [
+                "Linear model",
+                "Semi-log model",
+                "Lin-log model",
+                "Log-lin model",
+                "Log-log model"
+            ],
+            "correct_answer": "Log-log model"
+        },
+        {
+            "question": "The null hypothesis (states that):",
+            "options": [
+                "Nullifies the claim",
+                "Significant difference between the sample statistic and the population parameter",
+                "No difference between the sample statistic and the population parameter",
+                "Both (a) and (b)",
+                "Both (a) and (c)"
+            ],
+            "correct_answer": "Both (a) and (c)"
+        },
+        {
+            "question": "Hypothesis testing deals with:",
+            "options": [
+                "Mathematical significance",
+                "Statistical significance",
+                "It can deal with neither",
+                "It can deal with both, but they are two distinct concepts",
+                "It can deal with both, as both are identical concepts"
+            ],
+            "correct_answer": "Statistical significance"
+        },
+        {
+            "question": "The estimated value of the coefficient is assumed to follow a normal distribution because:",
+            "options": [
+                "That is the only distribution that appears in nature",
+                "Normal distribution allows for samples to be either random or non-random",
+                "The variables are also assumed to follow a normal distribution",
+                "The error term is assumed to follow a normal distribution",
+                "Both (c) and (d)"
+            ],
+            "correct_answer": "The error term is assumed to follow a normal distribution"
+        },
+        {
+            "question": "Choose the correct expression for the t-statistic:",
+            "options": [
+                "[estimated value of parameter – hypothesized value of parameter] / standard error for estimated value of parameter",
+                "[hypothesized value of parameter – estimated value of parameter] / standard error for estimated value of parameter",
+                "[estimated value of parameter – hypothesized value of parameter] / standard error for hypothesized value of parameter",
+                "[hypothesized value of parameter – estimated value of parameter] / standard error for hypothesized value of parameter",
+                "None of the above"
+            ],
+            "correct_answer": "[estimated value of parameter – hypothesized value of parameter] / standard error for estimated value of parameter"
+        },
+        {
+            "question": "Choose the most appropriate interpretation of a hypothesis in an econometric sense:",
+            "options": [
+                "An alternative statement of the research question",
+                "A guess about the true but unknown population parameter",
+                "That value of the parameter that conforms to a given economic theory",
+                "That value of the parameter that refutes a given economic theory",
+                "The observed value of a test-statistic for a given sample"
+            ],
+            "correct_answer": "A guess about the true but unknown population parameter"
+        },
+        {
+            "question": "Usually, for testing the significance of an explanatory variable, the hypothesized value of the population parameter is taken as:",
+            "options": [
+                "Zero",
+                "Mean value of the explanatory variable",
+                "Mean value of the explained variable",
+                "Depends on the research question",
+                "Cannot be said a priori, it is predicted from the model"
+            ],
+            "correct_answer": "Zero"
+        },
+        {
+            "question": "The critical region considers the:",
+            "options": [
+                "Values of the sample mean for which the null hypothesis is accepted",
+                "Values of the sample mean for which the null hypothesis is rejected",
+                "Values of the test statistic for which the null hypothesis is accepted",
+                "Values of the test statistic for which the null hypothesis is rejected",
+                "Both (b) and (d) are equivalent"
+            ],
+            "correct_answer": "Values of the test statistic for which the null hypothesis is rejected"
+        }
+    ]
+}

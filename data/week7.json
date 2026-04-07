@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "question": "What happens when number of explanatory variables in a model increase?",
+            "options": [
+                "R² may decrease or increase, but degrees of freedom always increase",
+                "R² may increase, but it cannot decrease, and degrees of freedom always increase",
+                "R² can never decrease, and degrees of freedom always decrease",
+                "Both R² and degrees of freedom increase",
+                "Both R² and degrees of freedom decrease"
+            ],
+            "correct_answer": "R² can never decrease, and degrees of freedom always decrease"
+        },
+        {
+            "question": "Why is an adjusted R² required?",
+            "options": [
+                "It provides more accurate goodness of fit when multiple explanatory variables are considered",
+                "It addresses the possibility that some of the explanatory variables may be correlated",
+                "It allows for comparison across models with different numbers of explanatory variables",
+                "Both (a) and (b)",
+                "Both (a) and (c)"
+            ],
+            "correct_answer": "It allows for comparison across models with different numbers of explanatory variables"
+        },
+        {
+            "question": "Choose the correct expression for adjusted R² for k parameters and sample size n:",
+            "options": [
+                "1-[RSS/(n-k)]/[TSS/(n-1)]",
+                "1-(1-R²)(n-k)/(n-1)",
+                "1-[RSS/(n-1)]/[TSS/(k-1)]",
+                "1-[RSS/(n-1)]/[TSS/(n-k)]",
+                "Both (a) and (b)"
+            ],
+            "correct_answer": "1-[RSS/(n-k)]/[TSS/(n-1)]"
+        },
+        {
+            "question": "A model with lower adjusted R² might still be better if:",
+            "options": [
+                "The sample is drawn sufficiently randomly",
+                "It makes sense theoretically",
+                "The explanatory variables are all significant",
+                "At least one explanatory variable is significant",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "It makes sense theoretically"
+        },
+        {
+            "question": "Choose the correct option:",
+            "options": [
+                "Adjusted R² can never be negative",
+                "Adjusted R² can be negative if R²=0",
+                "Adjusted R² can be negative even if the explanatory variables are all significant",
+                "Adjusted R² can be negative even if one explanatory variable is all significant",
+                "Both (c) and (d) are possible"
+            ],
+            "correct_answer": "Adjusted R² can be negative if R²=0"
+        },
+        {
+            "question": "To test if the responsiveness of Y for X₁ and X₂ is the same, which would be the best null hypothesis?",
+            "options": [
+                "H₀: β₁ = β₂",
+                "H₀: β₁ ≠ β₂",
+                "H₀: β₁ + β₂ = 0",
+                "H₀: β₁ + β₂ ≠ 0",
+                "H₀: β₁ + β₂ = 1"
+            ],
+            "correct_answer": "H₀: β₁ = β₂"
+        },
+        {
+            "question": "To test if a production function with two inputs X₁ and X₂ follow CRS, the best null hypothesis:",
+            "options": [
+                "H₀: β₁ = β₂",
+                "H₀: β₁ ≠ β₂",
+                "H₀: β₁ + β₂ = 0",
+                "H₀: β₁ + β₂ ≠ 0",
+                "H₀: β₁ + β₂ = 1"
+            ],
+            "correct_answer": "H₀: β₁ + β₂ = 1"
+        },
+        {
+            "question": "Under which situation is the null hypothesis to be rejected?",
+            "options": [
+                "Fcalc < Fcrit for appropriate degrees of freedom and level of significance",
+                "Fcalc = Fcrit for appropriate degrees of freedom and level of significance",
+                "Fcalc > Fcrit for appropriate degrees of freedom and level of significance",
+                "Both (a) and (b)",
+                "Either (a) or (b)"
+            ],
+            "correct_answer": "Fcalc > Fcrit for appropriate degrees of freedom and level of significance"
+        },
+        {
+            "question": "In the restricted least squares approach of the F-test using R²:",
+            "options": [
+                "The explanatory variables for the restricted and unrestricted models should be different",
+                "The explanatory variables for the restricted and unrestricted models should be the same",
+                "The dependent variables for the restricted and unrestricted models should be different",
+                "The dependent variables for the restricted and unrestricted models should be the same",
+                "Both (b) and (d) should hold"
+            ],
+            "correct_answer": "The dependent variables for the restricted and unrestricted models should be the same"
+        },
+        {
+            "question": "Choose the correct option:",
+            "options": [
+                "Individual significance implies joint significance",
+                "Individual significance implies joint significance only under sufficiently large sample",
+                "Individual significance implies joint significance only in single variable model",
+                "Individual significance may not imply joint significance",
+                "Both (c) and (d) are true"
+            ],
+            "correct_answer": "Both (c) and (d) are true"
+        }
+    ]
+}

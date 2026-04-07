@@ -1,0 +1,103 @@
+{
+    "questions": [
+        {
+            "question": "Which is true about the single variable regression model:",
+            "options": [
+                "It is the most common form of regression model",
+                "It assumes that the sample considered is a true representative of the population",
+                "It assumes that individual heterogeneity arises out of only one explanatory variable",
+                "Both (b) and (c)",
+                "All of (a), (b), (c)"
+            ],
+            "correct_answer": "It assumes that individual heterogeneity arises out of only one explanatory variable"
+        },
+        {
+            "question": "Which of the following is the reason for using multiple regression model arises in social science, but not in natural or physical science?",
+            "options": [
+                "Only in natural and physical sciences, the outcome variable is only impacted by single variables",
+                "Natural and physical sciences use experimental data, but social science considers observed data",
+                "Unlike social science, natural and physical science face measurement issue for multiple variables",
+                "Both (a) and (c)",
+                "None of the above"
+            ],
+            "correct_answer": "Natural and physical sciences use experimental data, but social science considers observed data"
+        },
+        {
+            "question": "What should we do to address the possible omitted variable bias?",
+            "options": [
+                "Assume that the error term is no longer normally distributed",
+                "Increase sample size",
+                "Modify the null hypothesis to account for the omitted variables",
+                "Include more variables in the model",
+                "Both (c) and (d)"
+            ],
+            "correct_answer": "Include more variables in the model"
+        },
+        {
+            "question": "The coefficient estimated in the multiple variable regression model assumes that:",
+            "options": [
+                "The other factors do not have a significant impact on the explained variable",
+                "The impact of the other factors is held constant",
+                "Neither of the assumptions (a) nor (b) is required to hold",
+                "At least one of assumptions (a) or (b) is required to hold",
+                "Both of the assumptions (a) and (b) are required to hold"
+            ],
+            "correct_answer": "The impact of the other factors is held constant"
+        },
+        {
+            "question": "If Y is explained by X₁ and X₂, to keep the impact of X₂ on Y constant in empirical data and get the coefficient of X₁, we regress:",
+            "options": [
+                "X₁ purified of X₂ on Y purified of X₂",
+                "Y purified of X₂ on X₁ purified of X₂",
+                "Y purified of X₁ on X₂ purified of X₁",
+                "Residual from regressing X₁ on X₂, on residual from regressing Y on X₂",
+                "Both (a) and (c) will give the required coefficient of X₁"
+            ],
+            "correct_answer": "Y purified of X₂ on X₁ purified of X₂"
+        },
+        {
+            "question": "In MLRM, if Y and X are the explained and explanatory variables, respectively, and β is the coefficient, then ordinary least squares estimator of β is:",
+            "options": [
+                "(X'X)⁻¹(X'Y)",
+                "(X'Y)⁻¹(X'X)",
+                "(Y'X)⁻¹(Y'Y)",
+                "(Y'X)⁻¹(X'Y)",
+                "(Y'Y)⁻¹(X'Y)"
+            ],
+            "correct_answer": "(X'X)⁻¹(X'Y)"
+        },
+        {
+            "question": "If we express a K-variable linear regression model in Y = Xβ + U, then, for sample size N, X is of order:",
+            "options": [
+                "N × K",
+                "N × (K − 1)",
+                "N × (K + 1)",
+                "(N + 1) × (K − 1)",
+                "(N − 1) × (K + 1)"
+            ],
+            "correct_answer": "N × (K + 1)"
+        },
+        {
+            "question": "If we express a k-variable linear regression model in Y = Xβ + U, then, for sample size N, β is of order:",
+            "options": [
+                "K × 1",
+                "(K − 1) × 1",
+                "(K + 1) × 1",
+                "(N + 1) × 1",
+                "(N − 1) × 1"
+            ],
+            "correct_answer": "(K + 1) × 1"
+        },
+        {
+            "question": "If we express a k-variable linear regression model in Y = Xβ + U, then, for sample size N, U is of order:",
+            "options": [
+                "N × 1",
+                "(K − 1) × 1",
+                "(K + 1) × 1",
+                "(N + 1) × 1",
+                "(N − 1) × 1"
+            ],
+            "correct_answer": "N × 1"
+        }
+    ]
+}

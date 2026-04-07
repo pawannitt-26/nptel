@@ -1,0 +1,103 @@
+{
+    "questions": [
+        {
+            "question": "The idea behind depersonalizing time-series data is to avoid the possibility of:",
+            "options": [
+                "Non-randomness in the sample",
+                "Spurious relation",
+                "Biasedness of estimates",
+                "Inconsistency in estimates",
+                "Both (a) and (b)"
+            ],
+            "correct_answer": "Spurious relation"
+        },
+        {
+            "question": "The core problem of the dummy variable trap is:",
+            "options": [
+                "Non-availability of appropriate data",
+                "Loss of accuracy in estimates",
+                "Collinearity problem",
+                "Auto-correlation problem",
+                "Both (c) and (d)"
+            ],
+            "correct_answer": "Collinearity problem"
+        },
+        {
+            "question": "Which of the following model transformations can never solve the multicollinearity problem?",
+            "options": [
+                "Consider a polynomial transformation of one of the correlated variables",
+                "Using factor analysis or principal component analysis",
+                "Consider panel data",
+                "Drop any variables that are added on an ad-hoc basis",
+                "All of the above options can solve some level of multicollinearity"
+            ],
+            "correct_answer": "All of the above options can solve some level of multicollinearity"
+        },
+        {
+            "question": "For which value of Variance Inflation factor (VIF) is multicollinearity expected to be present?",
+            "options": [
+                "0.7",
+                "0.9",
+                "9",
+                "11",
+                "Options (b), (c) and (d)"
+            ],
+            "correct_answer": "11"
+        },
+        {
+            "question": "In a model suffering from auto-correlation, the estimates will have the following properties:",
+            "options": [
+                "Unbiasedness",
+                "Consistency",
+                "Efficiency",
+                "Only (a) and (b)",
+                "Only (b) and (c)"
+            ],
+            "correct_answer": "Only (a) and (b)"
+        },
+        {
+            "question": "Choose the correct statement:",
+            "options": [
+                "Multicollinearity is a sample problem",
+                "If a model has high R², but the variables have a low tcalc value, it indicates multicollinearity",
+                "Even a weak linear relationship is a problem when considering multicollinearity",
+                "Both (a) and (b)",
+                "All of the options (a), (b), (c)"
+            ],
+            "correct_answer": "Both (a) and (b)"
+        },
+        {
+            "question": "The values for dL and dU in case of Durbin-Watson test for autocorrelation is based on given:",
+            "options": [
+                "Sample size",
+                "Number of parameters",
+                "Sample size and number of parameters",
+                "Number of parameters and level of significance",
+                "Sample size, number of parameters and level of significance"
+            ],
+            "correct_answer": "Sample size, number of parameters and level of significance"
+        },
+        {
+            "question": "Which of the following is/are limitation(s) of the Durbin Watson Test:",
+            "options": [
+                "It cannot detect higher orders of autocorrelation",
+                "The test may be inconclusive for some values of the test statistic",
+                "The test cannot detect when there is zero correlation",
+                "Both (a) and (b)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "Both (a) and (b)"
+        },
+        {
+            "question": "Which is typically a source of spatial correlation in particular?",
+            "options": [
+                "Similar values of omitted variables across observations",
+                "Inertia in the time series variable",
+                "First difference transformation",
+                "Both options (b) and (c)",
+                "All options (a), (b), and (c)"
+            ],
+            "correct_answer": "Similar values of omitted variables across observations"
+        }
+    ]
+}

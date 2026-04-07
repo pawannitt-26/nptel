@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "question": "The Chow test is a type of:",
+            "options": [
+                "t-test",
+                "F-test",
+                "χ²-test",
+                "May be either (a) or (b), depending on the research problem",
+                "May be either (b) or (c), depending on the research problem"
+            ],
+            "correct_answer": "F-test"
+        },
+        {
+            "question": "The validity of linear restrictions test is a type of:",
+            "options": [
+                "t-test",
+                "F-test",
+                "χ²-test",
+                "May be either (a) or (b), depending on the research problem",
+                "May be either (b) or (c), depending on the research problem"
+            ],
+            "correct_answer": "F-test"
+        },
+        {
+            "question": "While conducting the Chow test, for a model with N sample size, K parameters, and potentially 2 structural breaks, the degrees of freedom for the unrestricted model:",
+            "options": [
+                "1-(N-1)K",
+                "N-(N-1)K",
+                "N-2K",
+                "N-K",
+                "K"
+            ],
+            "correct_answer": "N-2K"
+        },
+        {
+            "question": "Which of the following options is the most incorrect application of the F-test?",
+            "options": [
+                "Individual and overall significance in the classical linear regression model",
+                "Individual and overall significance in a multiple variable linear regression model",
+                "Equality between regression coefficients",
+                "Both (a) and (b) are incorrect applications of the F-test",
+                "All of the options are correct applications of the F-test"
+            ],
+            "correct_answer": "Individual and overall significance in a multiple variable linear regression model"
+        },
+        {
+            "question": "The Chow test is used for:",
+            "options": [
+                "Detecting the presence of a structural break in the model",
+                "Introducing qualitative covariates in the model",
+                "Testing for the omitted variable bias in the model",
+                "Correcting for potential multicollinearity in the model",
+                "Both (a) and (b)"
+            ],
+            "correct_answer": "Detecting the presence of a structural break in the model"
+        },
+        {
+            "question": "Which is the correct interpretation for the coefficient of a dummy variable?",
+            "options": [
+                "It is the impact on Y when the relevant attribute is absent",
+                "It is the additional impact on Y when the relevant attribute is absent",
+                "It is not a standard interpretation and has to be derived according to the model",
+                "Both (a) and (c)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "Both (b) and (c)"
+        },
+        {
+            "question": "Which of the following is an ANOVA model:",
+            "options": [
+                "A model with only additive dummy variables and no other covariates",
+                "A model with an additive dummy variable and only one other covariate",
+                "A model with an additive and one interactive dummy variable and no other covariates",
+                "A model with an additive and one interactive dummy variable and only one other covariate",
+                "Both (c) and (d)"
+            ],
+            "correct_answer": "A model with only additive dummy variables and no other covariates"
+        },
+        {
+            "question": "Which of the following is an ANCOVA model:",
+            "options": [
+                "A model with an additive dummy variable and no other covariates",
+                "A model with additive dummy variable and other covariates",
+                "A model with an additive and one interactive dummy variable and no other covariates",
+                "A model with additive interactive dummy variable and other covariates",
+                "Both (b) and (d)"
+            ],
+            "correct_answer": "Both (b) and (d)"
+        },
+        {
+            "question": "Which of the following is not a limitation of the Chow test:",
+            "options": [
+                "It assumes that the samples for the restricted and unrestricted models are independent",
+                "It cannot conclude about the source of the structural break",
+                "It assumes that there are only qualitative covariates in the model",
+                "Only options (a) and (b)",
+                "Only options (b) and (c)"
+            ],
+            "correct_answer": "It assumes that there are only qualitative covariates in the model"
+        },
+        {
+            "question": "For the benchmark category, the value of the dummy is:",
+            "options": [
+                "Usually taken to be 1",
+                "Usually taken to be −1",
+                "Usually taken to be 0",
+                "Usually taken to be either 0 or 1",
+                "Depends on how the model is to be interpreted"
+            ],
+            "correct_answer": "Usually taken to be 0"
+        }
+    ]
+}

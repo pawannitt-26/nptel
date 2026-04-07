@@ -1,0 +1,103 @@
+{
+    "questions": [
+        {
+            "question": "Which of the following econometric problem is termed as \"kiss of death\":",
+            "options": [
+                "Multicollinearity",
+                "No variability in the explanatory variables",
+                "Model mis-specification",
+                "Autocorrelation",
+                "Heteroskedasticity"
+            ],
+            "correct_answer": "Model mis-specification"
+        },
+        {
+            "question": "Which of the following assumptions of CLRM is related to \"constant error variance\":",
+            "options": [
+                "Non-multicollinearity",
+                "Variability in the explanatory variables",
+                "No specification bias",
+                "Non-autocorrelation",
+                "Homoskedasticity"
+            ],
+            "correct_answer": "Homoskedasticity"
+        },
+        {
+            "question": "Which of the following is NOT an example of specification bias?",
+            "options": [
+                "Inclusion of relevant variables",
+                "Improper functional forms",
+                "Exclusion of relevant variables",
+                "Omitting relevant variables",
+                "All are examples of specification bias"
+            ],
+            "correct_answer": "Inclusion of relevant variables"
+        },
+        {
+            "question": "Which of the following is/are evidence(s) of serial correlation in the error of time-series data?",
+            "options": [
+                "Persistence of shock",
+                "Business cycles",
+                "Sudden change in the long-run average",
+                "Both (a) and (b)",
+                "Both (a) and (c)"
+            ],
+            "correct_answer": "Both (a) and (b)"
+        },
+        {
+            "question": "Ordinary Least Squares involves:",
+            "options": [
+                "Minimizing the sum of squares of errors",
+                "Minimizing the sum of squares of residuals",
+                "Maximizing the sum of squares of residuals",
+                "Maximizing the sum of absolute values of errors",
+                "Minimizing the sum of absolute values of errors"
+            ],
+            "correct_answer": "Minimizing the sum of squares of residuals"
+        },
+        {
+            "question": "Which of the following is a limitation of the Ordinary Least Squares Method?",
+            "options": [
+                "It allows for potential positive and negative errors",
+                "It cannot account for non-linearity in explanatory variables",
+                "It gives equal weightage to all error terms",
+                "Both (a) and (b)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "It gives equal weightage to all error terms"
+        },
+        {
+            "question": "How would the above limitation of OLS method (equal weightage to all errors) be addressed?",
+            "options": [
+                "By including observations with both positive and negative errors in the sample",
+                "By using the Weighted Least Squares method",
+                "The model should only have linear forms of explanatory variables",
+                "Both (a) and (b)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "By using the Weighted Least Squares method"
+        },
+        {
+            "question": "What is the motivation for interval estimation?",
+            "options": [
+                "To account for differences in the estimation of coefficients across different samples",
+                "To test the significance of the explanatory variables in a model",
+                "To address the risk of point estimation – drawing inference about population parameter from a single estimator",
+                "Both (a) and (b)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "To address the risk of point estimation – drawing inference about population parameter from a single estimator"
+        },
+        {
+            "question": "Through which of the following points will the regression line always pass through?",
+            "options": [
+                "The origin (0,0)",
+                "(Average of X, Average of Y)",
+                "(Minimum of X, Minimum of Y)",
+                "(Maximum of X, Maximum of Y)",
+                "Both (a) and (b)"
+            ],
+            "correct_answer": "(Average of X, Average of Y)"
+        }
+    ]
+}

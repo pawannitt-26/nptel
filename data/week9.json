@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "question": "Choose the correct nature of a dummy variable:",
+            "options": [
+                "It captures differential slope effect",
+                "It captures differential intercept effect",
+                "It converts qualitative information into quantitative form",
+                "Both (a) and (b)",
+                "All of (a), (b) and (c)"
+            ],
+            "correct_answer": "All of (a), (b) and (c)"
+        },
+        {
+            "question": "When we consider no interaction dummies to explain Y using X, we assume that:",
+            "options": [
+                "The responsiveness of mean Y with respect to X changes constantly across all dummy categories",
+                "The responsiveness of mean Y with respect to X is the same across all dummy categories",
+                "The responsiveness of mean Y with respect to dummy categories is the same across all values of X",
+                "The responsiveness of mean Y with respect to dummy categories is independent of the values of X",
+                "No such assumption is required. It depends on how the model is interpreted"
+            ],
+            "correct_answer": "The responsiveness of mean Y with respect to X is the same across all dummy categories"
+        },
+        {
+            "question": "Which of the following is a case where the difference-in-difference impact evaluation can be used?",
+            "options": [
+                "Impact of the establishment IT hub on real-estate prices",
+                "Impact of education on employee wages",
+                "Whether the income of an individual explains their consumption pattern",
+                "Both (a) and (c)",
+                "All of the options (a), (b), and (c)"
+            ],
+            "correct_answer": "Impact of the establishment IT hub on real-estate prices"
+        },
+        {
+            "question": "What is the shortcoming of the 2-equation approach to impact evaluation?",
+            "options": [
+                "It is tedious and requires highly advanced computations",
+                "It is not applicable when there are multiple variables in the model",
+                "It only gives the mathematical significance of the impact",
+                "Both (a) and (c)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "It only gives the mathematical significance of the impact"
+        },
+        {
+            "question": "Usually, for the treatment group, the value of the convenience dummy is taken as:",
+            "options": [
+                "0",
+                "1",
+                "-1",
+                "Either 0 or 1",
+                "It can take any value depending on how the model is to be interpreted"
+            ],
+            "correct_answer": "1"
+        },
+        {
+            "question": "Usually, for the control group, the value of the convenience dummy is taken as:",
+            "options": [
+                "0",
+                "1",
+                "-1",
+                "Either 0 or 1",
+                "It can take any value depending on how the model is to be interpreted"
+            ],
+            "correct_answer": "0"
+        },
+        {
+            "question": "Consider Y = β₀ + β₁D₁ + β₂D₂ + β₃(D₁ * D₂) + uᵢ; in this model: β₁ represents coefficients of",
+            "options": [
+                "Multiplicative dummy",
+                "Additive dummy",
+                "Differential slope",
+                "Both (a) and (c)",
+                "Information about D₁ is required for interpretation"
+            ],
+            "correct_answer": "Additive dummy"
+        },
+        {
+            "question": "Consider Y = β₀ + β₁D₁ + β₂D₂ + β₃(D₁ * D₂) + uᵢ; in this model: β₂ represents coefficient of",
+            "options": [
+                "Multiplicative dummy",
+                "Additive dummy",
+                "Differential slope",
+                "Both (a) and (c)",
+                "Information about D₂ is required for interpretation"
+            ],
+            "correct_answer": "Additive dummy"
+        },
+        {
+            "question": "Consider Y = β₀ + β_D D₁ + β₁X₁ + β(D₁ * X₁) + uᵢ; in this model: D₁ represents:",
+            "options": [
+                "Multiplicative dummy",
+                "Additive dummy",
+                "Differential slope",
+                "Both (a) and (c)",
+                "Information about D₁ is required for interpretation"
+            ],
+            "correct_answer": "Additive dummy"
+        },
+        {
+            "question": "Consider Y = β₀ + β_D D₁ + β₁X₁ + β₂(D₁ * X₁) + uᵢ; in this model: β₂ represents:",
+            "options": [
+                "Coefficient of multiplicative dummy",
+                "Coefficient of additive dummy",
+                "Differential slope",
+                "Both (a) and (c)",
+                "Information about D₁ is required for interpretation"
+            ],
+            "correct_answer": "Both (a) and (c)"
+        }
+    ]
+}

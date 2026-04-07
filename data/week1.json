@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "question": "Choose the most appropriate option:",
+      "options": [
+        "Econometrics is an art, but not necessarily a science",
+        "Econometrics is more of a science, but not really an art",
+        "Econometrics is both a science and an art",
+        "Econometrics used to be an art, but now it is more scientific",
+        "Econometrics used to be scientific, but now it is more of an art"
+      ],
+      "correct_answer": "Econometrics is both a science and an art"
+    },
+    {
+      "question": "Choose the most appropriate statement to justify making assumptions while estimating an econometric model:",
+      "options": [
+        "Assumptions help reduce the population size to a manageable subset",
+        "Assumptions describe an ideal world to give desirable estimates",
+        "Assumptions provide openings for counter-arguments in hypothesis building",
+        "Both (a) and (b)",
+        "Both (a) and (c)"
+      ],
+      "correct_answer": "Assumptions describe an ideal world to give desirable estimates"
+    },
+    {
+      "question": "Establishing statistical significance of a variable involves:",
+      "options": [
+        "Ruling out the possibility of a chance factor for the variable being significant in a given sample",
+        "Ensuring that an outcome always happens in real life or not",
+        "Representing the observed data in an easy-to-understand way",
+        "Both (a) and (b)",
+        "None of the options"
+      ],
+      "correct_answer": "Ruling out the possibility of a chance factor for the variable being significant in a given sample"
+    },
+    {
+      "question": "What is the key difference between Mathematical Economics and Econometrics?",
+      "options": [
+        "Econometrics does not involve economic theory, but Mathematical Economics uses theory",
+        "Mathematical Economics focuses on raw data collection and presentation, unlike Econometrics",
+        "Econometrics considers a random error in the model, unlike Mathematical Economics",
+        "Both (a) and (b)",
+        "Both (b) and (c)"
+      ],
+      "correct_answer": "Econometrics considers a random error in the model, unlike Mathematical Economics"
+    },
+    {
+      "question": "What is the key difference between Statistics and Econometrics?",
+      "options": [
+        "Econometrics is grounded in economic theory, whereas statistics is not based on economic theory",
+        "Econometrics uses larger sample sizes compared to statistics",
+        "Statistics cannot handle time series data, but econometrics can handle time series data",
+        "Econometrics does not use probability theory, but statistics uses probability theory",
+        "Both (b) and (c)"
+      ],
+      "correct_answer": "Econometrics is grounded in economic theory, whereas statistics is not based on economic theory"
+    },
+    {
+      "question": "Which, among the following, are desirable properties of an estimator?",
+      "options": [
+        "Efficiency",
+        "Unbiasedness",
+        "Consistency",
+        "Both (a) and (c)",
+        "All three: (a), (b) and (c)"
+      ],
+      "correct_answer": "All three: (a), (b) and (c)"
+    },
+    {
+      "question": "Which, among the following, are small sample properties of an estimator?",
+      "options": [
+        "Efficiency",
+        "Unbiasedness",
+        "Consistency",
+        "Both (a) and (b)",
+        "All three: (a), (b) and (c)"
+      ],
+      "correct_answer": "Both (a) and (b)"
+    },
+    {
+      "question": "Which of the following statements is relevant to efficiency?",
+      "options": [
+        "It involves the precision of the sample statistic",
+        "The expected value of the sample statistic must equal the population parameter",
+        "In large samples, the sample statistic must tend to the population parameter",
+        "It is an asymptotic property",
+        "Both (c) and (d)"
+      ],
+      "correct_answer": "It involves the precision of the sample statistic"
+    },
+    {
+      "question": "Which of the following statements is relevant to consistency?",
+      "options": [
+        "It involves the precision of the sample statistic",
+        "The expected value of the sample statistic must be equal to the population parameter",
+        "In large samples, the sample statistic must converge to the population parameter",
+        "It is an asymptotic property",
+        "Both (c) and (d)"
+      ],
+      "correct_answer": "Both (c) and (d)"
+    },
+    {
+      "question": "Choose which is NOT an objective of econometric analysis:",
+      "options": [
+        "Inference making about population parameter from sample statistic",
+        "Estimating a significant causal relationship",
+        "Forecasting and prediction",
+        "Providing normative justification for economic decision making",
+        "Options (a), (b), and (c)"
+      ],
+      "correct_answer": "Providing normative justification for economic decision making"
+    }
+  ]
+}
