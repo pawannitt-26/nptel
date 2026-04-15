@@ -181,7 +181,7 @@ function renderQuiz() {
             <div class="question-text">${q.question}</div>
             <div class="options-list">
                 ${q.options.map((opt, i) => `
-                    <div class="option" onclick="handleOptionClick('${opt}', this)">
+                    <div class="option" onclick="handleOptionClick(${i}, this)">
                         ${opt}
                     </div>
                 `).join('')}
@@ -194,10 +194,11 @@ function renderQuiz() {
     `;
 }
 
-function handleOptionClick(selected, el) {
+function handleOptionClick(selectedIndex, el) {
     if (appData.answered) return;
     appData.answered = true;
     
+    const selected = appData.questions[appData.currentIndex].options[selectedIndex];
     const correct = appData.questions[appData.currentIndex].correct_answer;
     const options = document.querySelectorAll('.option');
     const feedback = document.getElementById('quiz-feedback');
