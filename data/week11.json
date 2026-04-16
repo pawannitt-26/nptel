@@ -1,1 +1,114 @@
-{"questions": []}
+{
+    "questions": [
+        {
+            "question": "Which of the following properties of an estimator is lost in presence of heteroskedasticity?",
+            "options": [
+                "Unbiasedness",
+                "Consistency",
+                "Efficiency",
+                "Only (a) and (b)",
+                "Only (b) and (c)"
+            ],
+            "correct_answer": "Efficiency"
+        },
+        {
+            "question": "The null hypothesis for testing for heteroskedasticity is:",
+            "options": [
+                "H₀: There is no heteroskedasticity in the model",
+                "H₀: There is heteroskedasticity in the model",
+                "H₀: The error variance is not constant across observations",
+                "Both (a) and (c) are possible",
+                "Both (b) and (c) are possible"
+            ],
+            "correct_answer": "H₀: There is no heteroskedasticity in the model"
+        },
+        {
+            "question": "Which of the following patterns of heteroskedasticity is considered by Goldfeld-Quandt:",
+            "options": [
+                "σᵢ² = σ²Xᵢ",
+                "σᵢ² = σ²Xᵢ²",
+                "σᵢ² = αXᵢ²",
+                "Either (a) or (b)",
+                "None of the above"
+            ],
+            "correct_answer": "σᵢ² = σ²Xᵢ²"
+        },
+        {
+            "question": "What is a limitation of the Goldfeld-Quandt test?",
+            "options": [
+                "There is no clear rule for choosing the value of C (number of central observations to be deleted)",
+                "The procedure becomes tedious when the model has multiple parameters",
+                "The test is not applicable for small sample size",
+                "Both (a) and (b)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "Both (a) and (b)"
+        },
+        {
+            "question": "When should GLS method be used to correct heteroskedasticity?",
+            "options": [
+                "Only when σᵢ² is an increasing function of sample observations",
+                "Only when σᵢ² is a linear function of sample observations",
+                "Only when σᵢ² is a constant",
+                "Only when σᵢ² is known",
+                "Only under option (a) and (b)"
+            ],
+            "correct_answer": "Only when σᵢ² is known"
+        },
+        {
+            "question": "What is a limitation of White’s heteroskedasticity test?",
+            "options": [
+                "It requires a large sample size",
+                "It is only valid when σᵢ² is an increasing function of sample observations",
+                "It cannot be applied when the model has only one explanatory variable",
+                "Both options (a) and (b)",
+                "Both options (b) and (c)"
+            ],
+            "correct_answer": "It requires a large sample size"
+        },
+        {
+            "question": "In Bruesch Pagan test, the degrees of freedom for the χ² test depends on:",
+            "options": [
+                "Sample size",
+                "Number of parameters in the main model",
+                "Number of explanatory variables considered in the equation for σᵢ²",
+                "Only (a) and (c)",
+                "Only (b) and (c)"
+            ],
+            "correct_answer": "Number of explanatory variables considered in the equation for σᵢ²"
+        },
+        {
+            "question": "Which of the following is the expression for linear probability model?",
+            "options": [
+                "Pᵢ = α + βXᵢ",
+                "Pᵢ = [α + βXᵢ]⁻¹",
+                "Pᵢ = [1 + e^{αβXᵢ}]⁻¹",
+                "Pᵢ = [1 + e^{-α−βXᵢ}]⁻¹",
+                "None of the options are correct"
+            ],
+            "correct_answer": "Pᵢ = α + βXᵢ"
+        },
+        {
+            "question": "Which of the following is the expression for logit model?",
+            "options": [
+                "Pᵢ = α + βXᵢ",
+                "Pᵢ = [α + βXᵢ]⁻¹",
+                "Pᵢ = [1 + e^{αβXᵢ}]⁻¹",
+                "Pᵢ = [1 + e^{-α−βXᵢ}]⁻¹",
+                "None of the options are correct"
+            ],
+            "correct_answer": "Pᵢ = [1 + e^{-α−βXᵢ}]⁻¹"
+        },
+        {
+            "question": "Which of the following is a limitation of the linear probability model?",
+            "options": [
+                "It does not ensure that the predicted probability lies within the (0,1) range",
+                "Error does not follow normal distribution",
+                "The estimates are not unbiased",
+                "Both options (a) and (b)",
+                "All options (a), (b), and (c)"
+            ],
+            "correct_answer": "Both options (a) and (b)"
+        }
+    ]
+}

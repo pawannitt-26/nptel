@@ -1,1 +1,114 @@
-{"questions": []}
+{
+    "questions": [
+        {
+            "question": "What is the key difference between logit model and probit model:",
+            "options": [
+                "Logit is applicable for only small sample, but probit can also consider large sample",
+                "Logit is applicable for only large sample, but probit can also consider small sample",
+                "Logit considers logistic distribution whereas probit considers normal (cumulative) distribution",
+                "Both (a) and (b)",
+                "All options (a), (b) and (c)"
+            ],
+            "correct_answer": "Logit considers logistic distribution whereas probit considers normal (cumulative) distribution"
+        },
+        {
+            "question": "Which of the following is an example of truncated regression?",
+            "options": [
+                "Removing observations with X=0",
+                "Removing observations with Y=0",
+                "Removing observations with extreme values of X",
+                "Removing observations with extreme values of Y",
+                "Either (c) or (d)"
+            ],
+            "correct_answer": "Removing observations with Y=0"
+        },
+        {
+            "question": "Which of the following is a limited dependent variable model?",
+            "options": [
+                "Logit",
+                "Probit",
+                "Tobit",
+                "All of (a), (b), (c)",
+                "None of (a), (b), (c)"
+            ],
+            "correct_answer": "All of (a), (b), (c)"
+        },
+        {
+            "question": "Choose the correct difference between truncation and censoring:",
+            "options": [
+                "Truncation is a pre-sample phenomenon whereas censoring is a post-sample phenomenon",
+                "Truncation is a post-sample phenomenon whereas censoring is a pre-sample phenomenon",
+                "Truncation considers all data on X limited data on Y, but censoring considers all data on Y and X",
+                "Both (a) and (c)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "Truncation is a pre-sample phenomenon whereas censoring is a post-sample phenomenon"
+        },
+        {
+            "question": "Choose the correct statement:",
+            "options": [
+                "The probit model may or may not be a part of the tobit model",
+                "The probit model is always inbuilt into the first stage of the tobit model",
+                "The probit model is always inbuilt into the second stage of the tobit model",
+                "The probit model is never a part of the tobit model",
+                "The probit model is always inbuilt into the tobit model – but the stage depends on the model"
+            ],
+            "correct_answer": "The probit model is always inbuilt into the first stage of the tobit model"
+        },
+        {
+            "question": "Which of the following is the log-likelihood ratio alternative to the test for overall significance in qualitative response model follows?",
+            "options": [
+                "t",
+                "F",
+                "χ²",
+                "either (a) or (b) depending on the model",
+                "either (b) or (c) depending on the model"
+            ],
+            "correct_answer": "χ²"
+        },
+        {
+            "question": "Which of the following is a limitation of the tobit model?",
+            "options": [
+                "It does not provide unbiased estimates for a small sample size",
+                "The model cannot account for decision-making that happens in two stages",
+                "The model assumes that same explanatory variables influence both stages of decision-making",
+                "Both options (a) and (b)",
+                "Both options (a) and (c)"
+            ],
+            "correct_answer": "The model assumes that same explanatory variables influence both stages of decision-making"
+        },
+        {
+            "question": "Which of the following is the correct expression for Pseudo-R² in binary response model, if L_UR (L_R) is the log-likelihood function for the unrestricted (restricted model)?",
+            "options": [
+                "[L_R/L_UR] - 1",
+                "[L_UR/L_R] - 1",
+                "1 - [L_R/L_UR]",
+                "1 - [L_UR/L_R]",
+                "1/[L_R - L_UR]"
+            ],
+            "correct_answer": "1 - [L_UR/L_R]"
+        },
+        {
+            "question": "Which of the following is the correct expression for the likelihood ratio statistic in binary response model, if L_UR (L_R) is the log-likelihood value for the unrestricted (restricted model)?",
+            "options": [
+                "2/(L_UR - L_R)",
+                "1/[2(L_UR - L_R)]",
+                "2 - [L_UR/L_R]",
+                "2(L_UR - L_R)",
+                "2(L_R - L_UR)"
+            ],
+            "correct_answer": "2(L_UR - L_R)"
+        },
+        {
+            "question": "Which of the following research question is best suited to apply tobit model?",
+            "options": [
+                "Impact of establishing a school in a locality on real estate prices",
+                "Estimating elasticity of expenditure on cars on income, where not everyone has cars",
+                "Estimating probability of buying a house, as explained by income",
+                "Both (a) and (b)",
+                "Both (b) and (c)"
+            ],
+            "correct_answer": "Estimating elasticity of expenditure on cars on income, where not everyone has cars"
+        }
+    ]
+}
